@@ -18,4 +18,3 @@ java-package: jdk
 run: chmod +x gradlew
 - name: Build with Gradle
 run: ./gradlew assembleDebug
-
